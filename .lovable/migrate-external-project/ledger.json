@@ -1,0 +1,19 @@
+{
+  "source": "github",
+  "repository": "https://github.com/yuvadevlab/yuvaraj-creative-portfolio.git",
+  "capabilities": [
+    { "capability": "code", "source": "TanStack Start portfolio repository", "outcome": "migrate", "status": "in_progress", "next_action": "Import the compatible app and complete the missing portfolio pages." },
+    { "capability": "schema", "source": "contact_submissions migration", "outcome": "migrate", "status": "pending", "next_action": "Create the table in Lovable Cloud with anonymous insert-only access." },
+    { "capability": "records", "source": "No record export attached", "outcome": "migrate", "status": "pending", "next_action": "Request a sanitized contact_submissions export after the preview." },
+    { "capability": "auth_identities", "source": "No user-facing auth feature detected", "outcome": "not_present", "status": "verified", "next_action": "None." },
+    { "capability": "authorization", "source": "Public portfolio and public contact form", "outcome": "recreate", "status": "in_progress", "next_action": "Keep contact submissions private and allow only validated public inserts." },
+    { "capability": "uploaded_file_bytes", "source": "No user-uploaded application assets detected", "outcome": "not_present", "status": "verified", "next_action": "None." },
+    { "capability": "external_providers", "source": "No active application provider call sites detected", "outcome": "not_present", "status": "verified", "next_action": "None." },
+    { "capability": "public_endpoints", "source": "No custom public API routes detected", "outcome": "not_present", "status": "verified", "next_action": "None." },
+    { "capability": "callbacks_and_webhooks", "source": "No provider callbacks or webhooks detected", "outcome": "not_present", "status": "verified", "next_action": "None." },
+    { "capability": "schedules", "source": "No scheduled jobs detected", "outcome": "not_present", "status": "verified", "next_action": "None." },
+    { "capability": "secrets", "source": "No application secrets or required variable names detected", "outcome": "not_present", "status": "verified", "next_action": "None." },
+    { "capability": "cutover", "source": "Source repository", "outcome": "not_applicable", "status": "pending", "next_action": "Push the completed code through the connected Git sync, if configured." },
+    { "capability": "verification", "source": "Imported portfolio", "outcome": "verify", "status": "pending", "next_action": "Run build, tests, and browser checks for the completed routes and contact flow." }
+  ]
+}
